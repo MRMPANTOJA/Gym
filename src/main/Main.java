@@ -1,3 +1,9 @@
+package main;
+
+import model.Corrida;
+import model.Exercicio;
+import model.Musculacao;
+
 import java.util.ArrayList;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or

@@ -1,3 +1,5 @@
+package model;
+
 public class Musculacao implements Exercicio {
     private String grupoMuscular;
 
